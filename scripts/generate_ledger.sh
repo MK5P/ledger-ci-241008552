@@ -67,3 +67,4 @@ for cat_name in "${!category_count[@]}"; do
   printf -- '-%s: %d transactions ($%d approved, %d issues) %s\n' \
     "$cat_name" "${category_count[$cat_name]}" "${category_approved[$cat_name]:-0}" "$cat_iss" "$status_tag"
 done | sort
+# CARD_NUMBER=FAKE_TEST_ONLY
